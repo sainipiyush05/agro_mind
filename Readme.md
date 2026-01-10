@@ -11,7 +11,7 @@
 |  ------------------------------------------------------ |
 |  📍 Your Location                                       |
 |  [ Use GPS Button ]   or   [ Enter Village / PIN Code ] |
-|  [Submit]                                                |
+|  [Submit]                                               |
 ------------------------------------------------------------
 
 |  SECTION 2: RECOMMENDED CROPS (based on location)       |
@@ -20,7 +20,7 @@
 |  [ Crop Card: Wheat ]      [ Crop Card: Maize ]         |
 |  [ Crop Card: Mustard ]    [ View All → ]               |
 |  (Each card shows: rainfall match %, temp match %, icon)|
-------------------------------------------------------------
+----------------------------------------------------------
 
 |  SECTION 3: WHEN USER CLICKS A CROP → DETAILS PAGE →    |
 |  ------------------------------------------------------ |
@@ -32,11 +32,11 @@
 |    - Rainfall: 300–500 mm                               |
 |    - Soil: Loam, pH 6–7                                 |
 |                                                         |
-|  🧪 **Soil Preparation**                                 |
+|  🧪 **Soil Preparation**                                |
 |    - Plough 2–3 times                                   |
 |    - Add FYM 5–10 tons/acre                             |
 |                                                         |
-|  🌱 **Sowing Details**                                   |
+|  🌱 **Sowing Details**                                  |
 |    - Best time: Nov–Dec                                 |
 |    - Seed rate: 40–50 kg/acre                           |
 |    - Spacing: 20 cm                                     |
@@ -55,7 +55,7 @@
 |  SECTION 4: WEATHER + ALERTS (Home screen preview)      |
 |  ------------------------------------------------------ |
 |  ⛅ Today’s Weather: 28°C | Light Rain | Humidity 70%   |
-|  ⚠️ Alerts                                                |
+|  ⚠️ Alerts                                              |
 |   • Heavy rain expected in 48 hours — protect seedlings |
 |   • High wind tomorrow — avoid pesticide spraying       |
 |  [View Full Forecast →]                                 |
